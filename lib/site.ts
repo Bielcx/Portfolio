@@ -8,7 +8,7 @@ export const identity = {
   ens: "bielcx.eth",
   /** Conferido on-chain: bielcx.eth → este endereço, e o nome principal dele é bielcx.eth. */
   wallet: "0x419EB581BB57Cf3761F11C77EB85CB2bbc91a0b1",
-  email: "biel.cavalcanti1@hotmail.com",
+  email: "bielcx.eth@gmail.com",
   whatsapp: "https://wa.me/5511960137983",
   github: "https://github.com/Bielcx",
   x: "https://x.com/bielthegoat",
