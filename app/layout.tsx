@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   // metadataBase é o que faz o Next resolver /OGimage.png para uma URL
   // absoluta — sem ele o crawler recebe um caminho relativo e ignora a imagem.
   metadataBase: new URL(siteUrl),
-  title,
+  title: "BIELCX_WORKS", // só a aba; og/twitter seguem com o title de cima
   description,
   openGraph: {
     title,
