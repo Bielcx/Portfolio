@@ -72,7 +72,7 @@ export const collection = [
   {
     id: "001", name: "SkateHive", tag: "oss", img: "/screenshots/skatehive.png", bg: "cool",
     line: "decentralized skate social on Hive.",
-    traits: [["chain", "hive"], ["role", "contributor"], ["proof", "27 PRs merged"]],
+    traits: [["chain", "hive"], ["role", "contributor"], ["proof", "49 PRs merged"]],
     verify: [["prs", "https://github.com/SkateHive/skatehive3.0/pulls?q=is%3Apr+author%3ABielcx+is%3Amerged"], ["app", "https://skatehive.app"]],
   },
   {
